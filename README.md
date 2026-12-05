@@ -1,4 +1,4 @@
-# LiftWorks — Senior Design II | NACA 4-Series Airfoil Regression
+# LiftWorks — NACA 4-Series Airfoil Regression
 
 ## Project overview
 This project evaluates five supervised regression models — **Random Forest (RF), K-Nearest Neighbors (KNN), Decision Tree (DT), Multilayer Perceptron (MLP), and Support Vector Regression (SVR)** — for predicting lift ($C_l$), drag ($C_d$), and pitching-moment ($C_m$) coefficients from NASA PALMO NACA 4-series aerodynamic data.
